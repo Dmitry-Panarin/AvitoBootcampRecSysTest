@@ -1,0 +1,14 @@
+{
+  "selected": "catboost",
+  "approved": true,
+  "validation": {
+    "favorite_score": 0.15552781165963556,
+    "catboost": 0.1859196873038555,
+    "blend": 0.18531858063753942
+  },
+  "final": {
+    "favorite_score": 0.15735820917292687,
+    "catboost": 0.19443969421593058,
+    "blend": 0.1935246600573318
+  }
+}
